@@ -1,0 +1,313 @@
+{
+  "niches": {
+    "coaching": {
+      "label": "Coaching & Consulting",
+      "description": "High-ticket service pages that build trust and convert visitors into booked calls",
+      "icon": "🎯",
+      "sites": [
+        {
+          "id": "coaching-001",
+          "name": "Tony Robbins",
+          "url": "https://tonyrobbins.com",
+          "whyNotable": "Masterclass in high-energy hero with video background — converts for high-ticket seminars",
+          "screenshotPlaceholder": { "gradient": ["#1a1a2e", "#16213e"], "textColor": "#e2e8f0" },
+          "characteristics": ["Video hero background", "Bold typography", "Long-form sales page", "Urgency-driven CTAs", "Dark theme with warm accents"]
+        },
+        {
+          "id": "coaching-002",
+          "name": "Marie Forleo",
+          "url": "https://marieforleo.com",
+          "whyNotable": "Clean, personality-driven design — converts at 3.8% for B-School enrollment",
+          "screenshotPlaceholder": { "gradient": ["#fef3c7", "#f59e0b"], "textColor": "#1c1917" },
+          "characteristics": ["Personality-led hero", "Warm color palette", "Testimonial-heavy", "Clean navigation", "Playful yet professional"]
+        },
+        {
+          "id": "coaching-003",
+          "name": "Ramit Sethi",
+          "url": "https://iwillteachyoutoberich.com",
+          "whyNotable": "Data-driven copy with social proof — high conversion on email capture",
+          "screenshotPlaceholder": { "gradient": ["#064e3b", "#10b981"], "textColor": "#ecfdf5" },
+          "characteristics": ["Minimal navigation", "Long-form with social proof sections", "High-contrast CTA buttons", "Data-driven copy", "Clean whitespace"]
+        },
+        {
+          "id": "coaching-004",
+          "name": "Ali Abdaal",
+          "url": "https://aliabdaal.com",
+          "whyNotable": "Modern creator page — clean layout with multiple conversion paths",
+          "screenshotPlaceholder": { "gradient": ["#1e1b4b", "#6366f1"], "textColor": "#e0e7ff" },
+          "characteristics": ["Minimalist layout", "Card-based content grid", "Multiple CTAs", "Light/clean aesthetic", "YouTube-style social proof"]
+        },
+        {
+          "id": "coaching-005",
+          "name": "Brendon Burchard",
+          "url": "https://brendon.com",
+          "whyNotable": "High-energy design with countdown timers — creates urgency effectively",
+          "screenshotPlaceholder": { "gradient": ["#7c2d12", "#ea580c"], "textColor": "#fff7ed" },
+          "characteristics": ["Countdown timers", "Bold hero with headshot", "Urgency elements", "Testimonial carousels", "High-energy color scheme"]
+        },
+        {
+          "id": "coaching-006",
+          "name": "James Clear",
+          "url": "https://jamesclear.com",
+          "whyNotable": "Minimalist author page — incredible email conversion rate through simplicity",
+          "screenshotPlaceholder": { "gradient": ["#f8fafc", "#cbd5e1"], "textColor": "#0f172a" },
+          "characteristics": ["Ultra-minimalist", "Single focused CTA", "Clean typography", "White space mastery", "Content-first approach"]
+        },
+        {
+          "id": "coaching-007",
+          "name": "Amy Porterfield",
+          "url": "https://amyporterfield.com",
+          "whyNotable": "Course-focused landing page with excellent quiz funnel integration",
+          "screenshotPlaceholder": { "gradient": ["#581c87", "#a855f7"], "textColor": "#faf5ff" },
+          "characteristics": ["Quiz funnel integration", "Warm personal branding", "Course-focused layout", "Multi-step opt-in", "Testimonial sections"]
+        },
+        {
+          "id": "coaching-008",
+          "name": "Pat Flynn",
+          "url": "https://smartpassiveincome.com",
+          "whyNotable": "Trust-first design — transparent income reports build credibility instantly",
+          "screenshotPlaceholder": { "gradient": ["#052e16", "#22c55e"], "textColor": "#f0fdf4" },
+          "characteristics": ["Trust-first approach", "Income transparency", "Podcast-integrated", "Clean card layouts", "Green accent theme"]
+        },
+        {
+          "id": "coaching-009",
+          "name": "Mel Robbins",
+          "url": "https://melrobbins.com",
+          "whyNotable": "Bold personality brand — high-energy design that mirrors speaking style",
+          "screenshotPlaceholder": { "gradient": ["#312e81", "#4f46e5"], "textColor": "#eef2ff" },
+          "characteristics": ["Bold typography", "Personality-driven", "Book/media showcase", "Energetic color palette", "Strong personal brand"]
+        },
+        {
+          "id": "coaching-010",
+          "name": "Consulting.com",
+          "url": "https://consulting.com",
+          "whyNotable": "High-converting VSL page with social proof wall — converts cold traffic well",
+          "screenshotPlaceholder": { "gradient": ["#0c0a09", "#44403c"], "textColor": "#fafaf9" },
+          "characteristics": ["Video sales letter hero", "Social proof wall", "Dark premium theme", "Scarcity elements", "Single-page funnel"]
+        },
+        {
+          "id": "coaching-011",
+          "name": "Taki Moore",
+          "url": "https://takimoore.com",
+          "whyNotable": "Consultant-to-consultant branding — clean authority positioning with case studies",
+          "screenshotPlaceholder": { "gradient": ["#172554", "#3b82f6"], "textColor": "#dbeafe" },
+          "characteristics": ["Authority positioning", "Case study focused", "Professional blue palette", "Clean navigation", "Results-driven copy"]
+        },
+        {
+          "id": "coaching-012",
+          "name": "Marie Diamond",
+          "url": "https://mariediamond.com",
+          "whyNotable": "Spiritual coaching niche — beautiful imagery with ethereal design language",
+          "screenshotPlaceholder": { "gradient": ["#4a1942", "#c084fc"], "textColor": "#faf5ff" },
+          "characteristics": ["Ethereal imagery", "Spiritual aesthetic", "Warm purple palette", "Flowing layouts", "Gentle CTAs"]
+        }
+      ]
+    },
+    "ecommerce": {
+      "label": "E-commerce & DTC",
+      "description": "Direct-to-consumer brands that turn browsers into buyers with stunning product pages",
+      "icon": "🛍️",
+      "sites": [
+        {
+          "id": "ecom-001",
+          "name": "Allbirds",
+          "url": "https://allbirds.com",
+          "whyNotable": "Clean, sustainability-focused design — product-first hero with excellent mobile UX",
+          "screenshotPlaceholder": { "gradient": ["#f0fdf4", "#86efac"], "textColor": "#14532d" },
+          "characteristics": ["Product-first hero", "Sustainability messaging", "Clean white space", "Minimal navigation", "Nature-inspired palette"]
+        },
+        {
+          "id": "ecom-002",
+          "name": "Glossier",
+          "url": "https://glossier.com",
+          "whyNotable": "Millennial pink perfection — lifestyle imagery converts browsers into community members",
+          "screenshotPlaceholder": { "gradient": ["#fff1f2", "#fda4af"], "textColor": "#881337" },
+          "characteristics": ["Lifestyle-led imagery", "Community-focused", "Soft pink palette", "UGC integration", "Clean product grid"]
+        },
+        {
+          "id": "ecom-003",
+          "name": "Gymshark",
+          "url": "https://gymshark.com",
+          "whyNotable": "Bold, high-energy fitness brand — dark theme with powerful athlete imagery",
+          "screenshotPlaceholder": { "gradient": ["#0a0a0a", "#374151"], "textColor": "#f9fafb" },
+          "characteristics": ["Dark bold theme", "Athlete imagery", "High-energy layout", "Community-driven", "Strong CTAs"]
+        },
+        {
+          "id": "ecom-004",
+          "name": "Away",
+          "url": "https://awaytravel.com",
+          "whyNotable": "Premium travel brand — editorial-style photography with clean product showcase",
+          "screenshotPlaceholder": { "gradient": ["#1e3a5f", "#60a5fa"], "textColor": "#dbeafe" },
+          "characteristics": ["Editorial photography", "Premium positioning", "Clean product cards", "Lifestyle storytelling", "Subtle animations"]
+        },
+        {
+          "id": "ecom-005",
+          "name": "Warby Parker",
+          "url": "https://warbyparker.com",
+          "whyNotable": "Try-before-you-buy hero — conversion-optimized with virtual try-on CTA",
+          "screenshotPlaceholder": { "gradient": ["#fffbeb", "#fbbf24"], "textColor": "#451a03" },
+          "characteristics": ["Interactive try-on CTA", "Clean grid layout", "Warm approachable palette", "Social mission messaging", "Clear pricing"]
+        },
+        {
+          "id": "ecom-006",
+          "name": "Casper",
+          "url": "https://casper.com",
+          "whyNotable": "Trust-building mattress page — comparison tables and review integration done right",
+          "screenshotPlaceholder": { "gradient": ["#e0e7ff", "#818cf8"], "textColor": "#1e1b4b" },
+          "characteristics": ["Comparison tables", "Review integration", "Trust badges", "Clean blue palette", "Scroll-driven storytelling"]
+        },
+        {
+          "id": "ecom-007",
+          "name": "Mejuri",
+          "url": "https://mejuri.com",
+          "whyNotable": "Luxury jewelry on a budget — elegant minimal design with aspirational imagery",
+          "screenshotPlaceholder": { "gradient": ["#fefce8", "#d4a574"], "textColor": "#422006" },
+          "characteristics": ["Luxury minimal aesthetic", "Aspirational photography", "Warm gold tones", "Clean product grid", "Elegant typography"]
+        },
+        {
+          "id": "ecom-008",
+          "name": "Huel",
+          "url": "https://huel.com",
+          "whyNotable": "Subscription-first design — bold colors with science-backed social proof",
+          "screenshotPlaceholder": { "gradient": ["#0a0a0a", "#fbbf24"], "textColor": "#fefce8" },
+          "characteristics": ["Subscription-focused", "Bold color contrasts", "Science-backed claims", "Nutrition data display", "Strong brand identity"]
+        },
+        {
+          "id": "ecom-009",
+          "name": "Outdoor Voices",
+          "url": "https://outdoorvoices.com",
+          "whyNotable": "Community-first fitness brand — pastel palette with UGC-heavy social proof",
+          "screenshotPlaceholder": { "gradient": ["#fef9c3", "#86efac"], "textColor": "#365314" },
+          "characteristics": ["Pastel color palette", "Community UGC", "Active lifestyle imagery", "Playful typography", "Clean navigation"]
+        },
+        {
+          "id": "ecom-010",
+          "name": "Ritual",
+          "url": "https://ritual.com",
+          "whyNotable": "Transparent supplement brand — ingredient transparency as a conversion tool",
+          "screenshotPlaceholder": { "gradient": ["#fffbeb", "#fcd34d"], "textColor": "#1c1917" },
+          "characteristics": ["Transparency-focused", "Clean minimal design", "Yellow brand identity", "Ingredient showcasing", "Scroll animations"]
+        },
+        {
+          "id": "ecom-011",
+          "name": "Aesop",
+          "url": "https://aesop.com",
+          "whyNotable": "Ultra-premium brand experience — editorial design that feels like a magazine",
+          "screenshotPlaceholder": { "gradient": ["#292524", "#78716c"], "textColor": "#f5f5f4" },
+          "characteristics": ["Editorial layout", "Ultra-premium feel", "Muted earth tones", "Serif typography", "Gallery-style imagery"]
+        },
+        {
+          "id": "ecom-012",
+          "name": "Dollar Shave Club",
+          "url": "https://dollarshaveclub.com",
+          "whyNotable": "Humor-driven brand — bold copy with simple pricing that reduces friction",
+          "screenshotPlaceholder": { "gradient": ["#172554", "#1d4ed8"], "textColor": "#dbeafe" },
+          "characteristics": ["Humor in copy", "Simple pricing display", "Bold brand voice", "Clean product showcase", "Subscription-first layout"]
+        }
+      ]
+    },
+    "saas": {
+      "label": "SaaS & Tech",
+      "description": "Software landing pages that explain complex products simply and drive signups",
+      "icon": "⚡",
+      "sites": [
+        {
+          "id": "saas-001",
+          "name": "Linear",
+          "url": "https://linear.app",
+          "whyNotable": "Gold standard of SaaS design — dark theme with buttery animations and clean copy",
+          "screenshotPlaceholder": { "gradient": ["#0a0a0a", "#6366f1"], "textColor": "#e0e7ff" },
+          "characteristics": ["Dark premium theme", "Buttery smooth animations", "Minimal clean copy", "Product-led hero", "Purple accent palette"]
+        },
+        {
+          "id": "saas-002",
+          "name": "Vercel",
+          "url": "https://vercel.com",
+          "whyNotable": "Developer-focused dark design — technical credibility with beautiful gradients",
+          "screenshotPlaceholder": { "gradient": ["#000000", "#171717"], "textColor": "#fafafa" },
+          "characteristics": ["Pure dark theme", "Gradient accents", "Code-focused demos", "Technical credibility", "Minimal typography"]
+        },
+        {
+          "id": "saas-003",
+          "name": "Notion",
+          "url": "https://notion.so",
+          "whyNotable": "Clean, approachable SaaS page — illustration-led with excellent use case sections",
+          "screenshotPlaceholder": { "gradient": ["#fafafa", "#e5e5e5"], "textColor": "#171717" },
+          "characteristics": ["Light clean theme", "Custom illustrations", "Use case sections", "Approachable tone", "Template gallery showcase"]
+        },
+        {
+          "id": "saas-004",
+          "name": "Stripe",
+          "url": "https://stripe.com",
+          "whyNotable": "Gradient mastery — complex product explained beautifully with interactive demos",
+          "screenshotPlaceholder": { "gradient": ["#0a1628", "#635bff"], "textColor": "#e2e8f0" },
+          "characteristics": ["Gradient backgrounds", "Interactive code demos", "Enterprise credibility", "Multi-product showcase", "Technical elegance"]
+        },
+        {
+          "id": "saas-005",
+          "name": "Raycast",
+          "url": "https://raycast.com",
+          "whyNotable": "Developer tool with personality — dark UI with playful micro-interactions",
+          "screenshotPlaceholder": { "gradient": ["#18181b", "#ef4444"], "textColor": "#fef2f2" },
+          "characteristics": ["Dark developer UI", "Micro-interactions", "Extension showcase", "Community-driven", "Keyboard-first design"]
+        },
+        {
+          "id": "saas-006",
+          "name": "Framer",
+          "url": "https://framer.com",
+          "whyNotable": "Design tool for designers — the page itself is a demo of the product's capabilities",
+          "screenshotPlaceholder": { "gradient": ["#0a0a0a", "#0ea5e9"], "textColor": "#e0f2fe" },
+          "characteristics": ["Product-as-demo", "Bold animations", "Dark theme", "Creative showcase", "Interactive elements"]
+        },
+        {
+          "id": "saas-007",
+          "name": "Loom",
+          "url": "https://loom.com",
+          "whyNotable": "Simple value prop — video-first hero that demonstrates the product instantly",
+          "screenshotPlaceholder": { "gradient": ["#6d28d9", "#a78bfa"], "textColor": "#f5f3ff" },
+          "characteristics": ["Video-first hero", "Simple value proposition", "Purple brand identity", "Use case examples", "Social proof logos"]
+        },
+        {
+          "id": "saas-008",
+          "name": "Supabase",
+          "url": "https://supabase.com",
+          "whyNotable": "Open-source SaaS branding — dark hacker aesthetic with green terminal vibes",
+          "screenshotPlaceholder": { "gradient": ["#0a0a0a", "#22c55e"], "textColor": "#dcfce7" },
+          "characteristics": ["Dark hacker aesthetic", "Green brand identity", "Code snippets in hero", "Open-source positioning", "Developer community focus"]
+        },
+        {
+          "id": "saas-009",
+          "name": "Figma",
+          "url": "https://figma.com",
+          "whyNotable": "Collaboration-focused — multi-cursor design language that sells the core feature",
+          "screenshotPlaceholder": { "gradient": ["#1e1e1e", "#a259ff"], "textColor": "#f3e8ff" },
+          "characteristics": ["Collaboration-themed", "Colorful brand palette", "Feature-rich showcase", "Community-driven", "Interactive demos"]
+        },
+        {
+          "id": "saas-010",
+          "name": "Resend",
+          "url": "https://resend.com",
+          "whyNotable": "Developer email done right — ultra-clean dark design with code-first approach",
+          "screenshotPlaceholder": { "gradient": ["#09090b", "#18181b"], "textColor": "#fafafa" },
+          "characteristics": ["Ultra-minimal dark", "Code-first hero", "Clean sans-serif", "Developer-focused", "API documentation style"]
+        },
+        {
+          "id": "saas-011",
+          "name": "Clerk",
+          "url": "https://clerk.com",
+          "whyNotable": "Auth as a product — component preview hero that lets you see before you sign up",
+          "screenshotPlaceholder": { "gradient": ["#1a1a2e", "#7c3aed"], "textColor": "#ede9fe" },
+          "characteristics": ["Component preview hero", "Interactive demo", "Purple/dark theme", "Developer docs integration", "Trust logos"]
+        },
+        {
+          "id": "saas-012",
+          "name": "Cal.com",
+          "url": "https://cal.com",
+          "whyNotable": "Open-source scheduling — clean, friendly design that makes enterprise feel approachable",
+          "screenshotPlaceholder": { "gradient": ["#fafafa", "#e2e8f0"], "textColor": "#0f172a" },
+          "characteristics": ["Light approachable theme", "Open-source messaging", "Clean product screenshots", "Friendly illustrations", "Comparison tables"]
+        }
+      ]
+    }
+  }
+}
